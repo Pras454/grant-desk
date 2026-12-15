@@ -1,0 +1,78 @@
+contract 0x70eF7eF2214839059F3929426558525f6d2a9554
+total before 0
+create_proposal tx 0x4b613f37adfb9ff0cbc9f61a291b7df0d21f9225a2ad80275110d7c00c59ce04
+create_proposal tx 0x8f01cecdb6f585a3fa1ef5e241a44632c732bb665b3a57a8f884da0cba5db9e7
+create_proposal tx 0x5c66d2b4d0c6e4fda739416e01144e0ff823c1f7f824fbd6fcf00703e23738cd
+create_proposal tx 0x822a1e7b151d0be596c80773a78ea6dcc89926bed94102bfc61d554c92d35843
+create_proposal tx 0x362a7d258a45adb6dfccecd7e20d68a1669d895499ed1ca5fb8817ece0c5288b
+create_proposal tx 0x7da6d7018800417ab3ec1d5903182f3d81df341ecdfa0ee256148946950abf2e
+add_evidence tx 0x32162eeddebab26967d802726da80dcc2d77272439b4e3972ba41e280ead7362
+add_evidence tx 0xb67ddfd8bf51869e2e2710711d14f11197120ce687b60244bff42982f7445bab
+add_evidence tx 0x861c82583736c74202b30750b18ec400d7a0ae78a45a468612f118d523862545
+add_evidence tx 0x7287cf42addc65a60606d61c1472beacfe7dad217d2afddf54eb0ef908d63491
+resolve_proposal tx 0xadf9c526f2bd897bab591b479607d477dfa2ccf3e2cf742e83b4862b61ac466a
+case0 {
+  evidence_url: 'https://pras454.github.io/grant-desk/evidence/proposal-full.json',
+  proposal: 'Open-source flood-map toolkit',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'resolved',
+  type: 'open_source',
+  verdict: 'fund_full'
+}
+PASS case0 expected fund_full got fund_full
+resolve_proposal tx 0x7eb2a1d620087b6edadd23f4adf791bffade4b220c077079143bbf4417062cd4
+case1 {
+  evidence_url: 'https://pras454.github.io/grant-desk/evidence/proposal-partial.json',
+  proposal: 'Village coding clubs expansion',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'resolved',
+  type: 'education',
+  verdict: 'fund_partial'
+}
+PASS case1 expected fund_partial got fund_partial
+resolve_proposal tx 0x45e78e3f22f169283f7eedbeb131416770fdc14772b81a12046299128388a3b4
+case2 {
+  evidence_url: 'https://pras454.github.io/grant-desk/evidence/proposal-revise.json',
+  proposal: 'River clean-up awareness drive',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'resolved',
+  type: 'community',
+  verdict: 'revise_resubmit'
+}
+PASS case2 expected revise_resubmit got revise_resubmit
+resolve_proposal tx 0xb6f0dc4d243ee348fb2da56ad91bb66293b3bfe1aa2dd12fb2918bbf3a43db2e
+case3 {
+  evidence_url: 'https://pras454.github.io/grant-desk/evidence/proposal-reject.json',
+  proposal: 'Closed commercial trading bot',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'resolved',
+  type: 'research',
+  verdict: 'reject_proposal'
+}
+PASS case3 expected reject_proposal got reject_proposal
+resolve_proposal tx 0xfe85f4d7937a9050b9f20bc2e3b3a222e82453e8b1ae9ad8c236e9ec3eb88011
+case4 {
+  evidence_url: '',
+  proposal: 'Proposal with no document',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'resolved',
+  type: 'infrastructure',
+  verdict: 'inconclusive'
+}
+PASS case4 expected inconclusive got inconclusive
+cancel_proposal tx 0x6f2a1290f8759da36d50fed23da54d92b9fbb53980aceab7fccc2380a47ed461
+case5 {
+  evidence_url: '',
+  proposal: 'Withdrawn workshop proposal',
+  rules_url: 'https://pras454.github.io/grant-desk/evidence/grant-criteria.json',
+  status: 'cancelled',
+  type: 'education',
+  verdict: ''
+}
+PASS case5 expected cancelled got cancelled
+percent case0 100
+percent case1 50
+percent case2 0
+percent case3 0
+percent case4 0
+total after 6
